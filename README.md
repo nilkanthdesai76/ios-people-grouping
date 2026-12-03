@@ -34,7 +34,7 @@ An on-device iOS demo that groups your photo library by person, like **People** 
    ```
 
    The source folder is synchronized, so Xcode picks the model up automatically. Without it the app still runs, using a much less accurate Vision feature-print fallback, and shows a warning in Settings.
-3. Set your own bundle identifier (it ships as `com.example.peoplegrouping`) and your team under Signing & Capabilities.
+3. Set your own bundle identifier and team under Signing & Capabilities (the project ships with Xcode's placeholder ID).
 4. Run on your iPhone, allow Photos access, and tap **Start Scan** on the Scan tab.
 
 Build check from the command line:
